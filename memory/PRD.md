@@ -16,6 +16,12 @@ Build a landing page for NGO "Siyarasoi Foundation" that provides free meals to 
 - **Database**: MongoDB (not connected yet)
 - **Deployment**: Emergent platform
 
+## Branding Assets
+- **Logo**: Custom circular logo with temple imagery and food donation symbolism
+- **Tagline (Hindi)**: अन्नदान ही महादान (Anndan hi Mahadaan)
+- **Tagline (English)**: Donation of food is the greatest donation
+- **Logo Location**: `/app/frontend/public/siyarasoi-logo.jpg`
+
 ## What's Been Implemented (December 2025)
 
 ### ✅ Phase 1: Frontend with Mock Data (Completed)
@@ -23,6 +29,7 @@ Build a landing page for NGO "Siyarasoi Foundation" that provides free meals to 
    - Sticky navigation with scroll effect
    - Mobile responsive menu
    - Smooth scrolling to sections
+   - **Custom logo with tagline integration**
 
 2. **Hero Section** (`/app/frontend/src/components/Hero.jsx`)
    - Full-screen hero with background image
@@ -56,6 +63,7 @@ Build a landing page for NGO "Siyarasoi Foundation" that provides free meals to 
 7. **Footer** (`/app/frontend/src/components/Footer.jsx`)
    - Multi-column layout with links
    - Contact information
+   - **Custom logo with tagline in both Hindi and English**
    - Social proof messaging
 
 8. **Mock Data** (`/app/frontend/src/mock.js`)

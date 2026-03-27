@@ -29,9 +29,19 @@ const Header = () => {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
-          <div className="flex items-center space-x-2">
-            <div className="text-2xl sm:text-3xl font-bold text-teal-700">
-              Siyarasoi <span className="text-emerald-600">Foundation</span>
+          <div className="flex items-center space-x-3">
+            <img 
+              src="/siyarasoi-logo.jpg" 
+              alt="Siyarasoi Foundation Logo" 
+              className="h-14 w-14 sm:h-16 sm:w-16 object-contain rounded-full"
+            />
+            <div className="flex flex-col">
+              <div className="text-xl sm:text-2xl font-bold text-teal-700">
+                Siyarasoi Foundation
+              </div>
+              <div className="text-xs sm:text-sm text-gray-600 italic">
+                अन्नदान ही महादान
+              </div>
             </div>
           </div>
 

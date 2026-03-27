@@ -17,15 +17,22 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
           {/* Brand Section */}
           <div>
-            <div className="flex items-center space-x-2 mb-4">
-              <Heart className="text-teal-400" size={24} />
-              <span className="text-xl font-bold text-white">Siyarasoi Foundation</span>
+            <div className="flex items-center space-x-3 mb-4">
+              <img 
+                src="/siyarasoi-logo.jpg" 
+                alt="Siyarasoi Foundation Logo" 
+                className="h-16 w-16 object-contain rounded-full"
+              />
+              <div>
+                <span className="text-xl font-bold text-white block">Siyarasoi Foundation</span>
+                <span className="text-sm text-teal-300 italic">अन्नदान ही महादान</span>
+              </div>
             </div>
             <p className="text-gray-400 leading-relaxed mb-4">
               Committed to providing free, nutritious meals to those in need across the Ayodhya region.
             </p>
-            <p className="text-sm text-gray-500">
-              Feeding hope, nourishing lives.
+            <p className="text-sm text-emerald-400 font-medium">
+              Anndan hi Mahadaan - Donation of food is the greatest donation.
             </p>
           </div>
 
