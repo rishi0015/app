@@ -19,7 +19,7 @@ const Contact = () => {
 
   const handleChange = (e) => {
     const { name, value } = e.target;
-    setFormData(prev => ({
+    setFormData((prev) => ({
       ...prev,
       [name]: value
     }));
@@ -94,8 +94,8 @@ const Contact = () => {
                 </div>
                 <div>
                   <h4 className="font-semibold text-gray-900 mb-1">Phone</h4>
-                  <p className="text-gray-600">
-                    +91 XXX XXX XXXX
+                  <p className="text-gray-600">+91 87933 90845
+
                   </p>
                 </div>
               </div>
@@ -106,8 +106,8 @@ const Contact = () => {
                 </div>
                 <div>
                   <h4 className="font-semibold text-gray-900 mb-1">Email</h4>
-                  <p className="text-gray-600">
-                    contact@siyarasoi.org
+                  <p className="text-gray-600">siyarasoifoundation@gmail.com
+
                   </p>
                 </div>
               </div>
@@ -142,8 +142,8 @@ const Contact = () => {
                   onChange={handleChange}
                   required
                   placeholder="Enter your full name"
-                  className="mt-1"
-                />
+                  className="mt-1" />
+
               </div>
 
               <div>
@@ -158,8 +158,8 @@ const Contact = () => {
                   onChange={handleChange}
                   required
                   placeholder="your.email@example.com"
-                  className="mt-1"
-                />
+                  className="mt-1" />
+
               </div>
 
               <div>
@@ -173,8 +173,8 @@ const Contact = () => {
                   value={formData.phone}
                   onChange={handleChange}
                   placeholder="+91 XXXXX XXXXX"
-                  className="mt-1"
-                />
+                  className="mt-1" />
+
               </div>
 
               <div>
@@ -187,8 +187,8 @@ const Contact = () => {
                   value={formData.helpType}
                   onChange={handleChange}
                   required
-                  className="w-full mt-1 px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-500"
-                >
+                  className="w-full mt-1 px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-500">
+
                   <option value="general">General Inquiry</option>
                   <option value="donate">Make a Donation</option>
                   <option value="volunteer">Become a Volunteer</option>
@@ -208,15 +208,15 @@ const Contact = () => {
                   required
                   placeholder="Tell us how you'd like to help or what you'd like to know..."
                   rows={5}
-                  className="mt-1"
-                />
+                  className="mt-1" />
+
               </div>
 
               <Button
                 type="submit"
                 disabled={isSubmitting}
-                className="w-full bg-gradient-to-r from-teal-600 to-emerald-600 hover:from-teal-700 hover:to-emerald-700 text-white text-lg py-6"
-              >
+                className="w-full bg-gradient-to-r from-teal-600 to-emerald-600 hover:from-teal-700 hover:to-emerald-700 text-white text-lg py-6">
+
                 {isSubmitting ? 'Sending...' : 'Send Message'}
                 <Send className="ml-2" size={20} />
               </Button>
@@ -224,8 +224,8 @@ const Contact = () => {
           </div>
         </div>
       </div>
-    </section>
-  );
+    </section>);
+
 };
 
 export default Contact;
