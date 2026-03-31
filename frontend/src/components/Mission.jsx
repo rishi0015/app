@@ -50,8 +50,8 @@ const Mission = () => {
         {/* Mission Image Section */}
         <div className="relative rounded-2xl overflow-hidden shadow-xl">
           <img
-            src="https://images.pexels.com/photos/6646907/pexels-photo-6646907.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
-            alt="Volunteers with aid boxes"
+            src="/volunteer-serving.png"
+            alt="Volunteers serving meals with Ayodhya temple in background"
             className="w-full h-96 object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-teal-900/80 via-teal-900/40 to-transparent flex items-end">
